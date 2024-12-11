@@ -62,5 +62,5 @@ Layout of the key areas of work that need to be addressed as we progress through
  
 
 ## Files & Resources
-Document Sharing
+
 We are storing all notes, presentations, and PDF versions of reference literature to this OneDrive [Project Folder](https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/sgree152_jh_edu/Documents/Critical%20Infrastructure%20Protection/Project?csf=1&web=1&e=HIXdHt): 
