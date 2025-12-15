@@ -25,7 +25,7 @@ Layout of the key areas of work that need to be addressed as we progress through
 
 ### Reinforcement Learning and Machine Learning Algorithms 
 
-**Role:** Gloria (Research Assistant 
+**Role:** Gloria
 
 * Defining algorithms and researching additional methods as needed 
 
