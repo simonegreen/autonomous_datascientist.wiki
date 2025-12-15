@@ -10,53 +10,50 @@ After initial implementation of our system using artificial data, we demonstrate
 ## Project Task Areas
 Layout of the key areas of work that need to be addressed as we progress through our project, as well as roles and responsibilities. These roles highlight the primary responsibility of each task area, but there is also room for each team member to collaborate throughout the project. 
 
-### Project Members
+### Presentation Deliverables 
 
-**Capstone Members**: Simone Green, Aimee Liang, Abby Nelson​
-
-**Advisor**: Dr. Lanier Watkins​
-
-**Research Assistant**: Zimo (Gloria) Zhang
-
-### Capstone Deliverables 
 
 **Role:** Abby 
 
-* GPU Lead, responsible for ADaS 2.0 GPU integration and deployment
-
-* Assisting with general debugging in other task areas
+* Managing progress toward completion of the paper and presentation 
 
 * Organizing GitHub/codebase and file storage 
 
+* Reviewing weekly progress against project plan and update in GitHub
+
+* Assisting with general debugging in other task areas
+
 ### Reinforcement Learning and Machine Learning Algorithms 
 
+**Role:** Gloria (Research Assistant 
+
+* Defining algorithms and researching additional methods as needed 
+
+* Analyzing performance results of RL and ML 
+
+* Managing features and algorithms necessary for code implementation 
+
+### Code Implementation and Deployment 
 
 **Role:** Simone 
-
-* Backend Lead for reinforcement learning and machine learning components 
 
 * Managing delegation of code issues in GitHub and checking progress 
 
 * Coordinating dataset preparation and transformations
 
+* Leading development of code base and execution to deliver results
+
+### Research and References 
 
 **Role:** Aimee 
- 
-* Design, Frontend, and Large Language model (LLM) lead
 
-* Assisting with general debugging across the project
+* Managing related works gathering and organization 
 
-* Managing progress toward completion of the paper and final demo
+* Ensuring all references are cited related to work 
 
-* Organizing GitHub/codebase and file storage 
+* Supporting code development based on research guidance 
 
-
-**Role:** Gloria 
-
-* Developing and implementing LLM code components
-
-* Assisting with documentation and organization of file storage
-
+* Coordinating with RL/ML lead to ensure cohesion and proper understanding 
 
 ### Team Lead 
 
@@ -69,4 +66,5 @@ Layout of the key areas of work that need to be addressed as we progress through
 
 ## Files & Resources
 
-We are storing all notes, presentations, and PDF versions of reference literature to this OneDrive [Project Folder](https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/anelso83_jh_edu/IgDgxxJV6aidRaPjnUs9DPl6AUO1xWw1DRuaszWHpXhbY8k?e=nkf9Ah): 
+We are storing all notes, presentations, and PDF versions of reference literature to this OneDrive [Project Folder](https://livejohnshopkins-my.sharepoint.com/:f:/r/personal/sgree152_jh_edu/Documents/Critical%20Infrastructure%20Protection/Project?csf=1&web=1&e=HIXdHt): 
+
